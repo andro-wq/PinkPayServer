@@ -1,0 +1,47 @@
+"project_info": {
+    "project_number": "856943499989",
+    "project_id": "pinkpaygateway",
+    "storage_bucket": "pinkpaygateway.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856943499989:android:cd21020897de727823205c",
+        "android_client_info": {
+          "package_name": "com.airos.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxMWkfUAagZOLo4SMTrAGlhFE0qAUEgtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856943499989:android:cf72ac72dc51647923205c",
+        "android_client_info": {
+          "package_name": "com.pinkpay.server"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxMWkfUAagZOLo4SMTrAGlhFE0qAUEgtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
